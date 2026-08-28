@@ -35,6 +35,7 @@
 ## DCAT Interagency Maintenance Team
 
 - [DCAT Interagency Maintenance Team](DCAT-Interagency-Maintenance-Team)
+- [DCAT Interagency Maintenance Team CHARTER](DCAT-Interagency-Maintenance-Team CHARTER)
 - [Maintenance Process Overview](Maintenance-Process-Overview)
 - [Roles and Responsibilities](Maintenance-Roles-and-Responsibilities)
 - [Issue Triage and GitHub Workflow](Issue-Triage-and-GitHub-Workflow)
