@@ -13,7 +13,8 @@ This wiki provides information for agencies implementing the DCAT-US 3 metadata 
 - [Data.gov Team Workflow for Harvest Source Requests](Data-gov-Team-Workflow-for-Harvest-Source-Requests)
 - [Tracking Boards and Issue Management](Tracking-Boards-and-Issue-Management)
 
-Links
+## Links
+
 DCAT-US 3 Updates:
 https://resources.data.gov/resources/dcat-us-3-updates/
 
