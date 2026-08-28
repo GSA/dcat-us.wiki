@@ -402,7 +402,6 @@ The security considerations note should explain:
 
 The following template may be used or adapted for DCAT-US GitHub issues.
 
-```markdown
 ## Issue Type
 
 Select one:
