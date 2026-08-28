@@ -1,25 +1,33 @@
-# DCAT-US 3 Implementation Support
+## DCAT-US 3 Implementation Support
 
-This wiki provides information for agencies implementing the DCAT-US 3 metadata standard and coordinating harvest source updates with Data.gov.
+- [Home](Home)
 
-## Key Areas
+## Meetings
 
 - [Meeting Schedule and Engagement Forums](Meeting-Schedule-and-Engagement-Forums)
+
+## Implementation Resources
+
 - [DCAT-US 3 Implementation Resources](DCAT-US-3-Implementation-Resources)
 - [Agency Workflow for DCAT-US 3 Harvest Source Requests](Agency-Workflow-for-Harvest-Source-Requests)
 - [Inventory.data.gov Access](Inventory-data-gov-Access)
 - [Harvest Source Review and Validation](Harvest-Source-Review-and-Validation)
 - [Harvest Source Change Requests](Harvest-Source-Change-Requests)
+
+## Data.gov Team Process
+
 - [Data.gov Team Workflow for Harvest Source Requests](Data-gov-Team-Workflow-for-Harvest-Source-Requests)
 - [Tracking Boards and Issue Management](Tracking-Boards-and-Issue-Management)
 
-## Links
+## FAQs
 
-DCAT-US 3 Updates:
-https://resources.data.gov/resources/dcat-us-3-updates/
+- [FAQ Overview](FAQ-Overview)
+- [DCAT-US 3 Technical Implementation FAQ](DCAT-US-3-Technical-Implementation-FAQ)
+- [Harvest Source Request FAQ](Harvest-Source-Request-FAQ)
+- [Inventory.data.gov Access FAQ](Inventory-data-gov-Access-FAQ)
+- [Meeting FAQ](Meeting-FAQ)
+- [Tracking and Issue Routing FAQ](Tracking-and-Issue-Routing-FAQ)
 
-DCAT-US 3 Implementation Guide:
-https://resources.data.gov/resources/dcat-us-3-implementation/
+## Reference
 
-DCAT-US 3 Technical FAQs:
-https://github.com/GSA/dcat-us/wiki
+- [Glossary](Glossary)
