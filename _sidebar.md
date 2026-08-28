@@ -31,3 +31,16 @@
 ## Reference
 
 - [Glossary](Glossary)
+
+## DCAT Interagency Maintenance Team
+
+- [DCAT Interagency Maintenance Team](DCAT-Interagency-Maintenance-Team)
+- [Maintenance Process Overview](Maintenance-Process-Overview)
+- [Roles and Responsibilities](Maintenance-Roles-and-Responsibilities)
+- [Issue Triage and GitHub Workflow](Issue-Triage-and-GitHub-Workflow)
+- [Semi-Annual Release Cycles](Semi-Annual-Release-Cycles)
+- [Agency Feedback and Participation](Agency-Feedback-and-Participation)
+- [Release Communications and Outreach](Release-Communications-and-Outreach)
+- [Annual Retrospective](Annual-Retrospective)
+- [Maintenance Meeting Schedule](Maintenance-Meeting-Schedule)
+- [Maintenance Templates](Maintenance-Templates)
