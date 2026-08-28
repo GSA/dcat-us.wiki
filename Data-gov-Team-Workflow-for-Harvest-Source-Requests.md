@@ -8,7 +8,7 @@ Once an agency submits a request for a new DCAT-US 3 harvest source or a change 
 - [ ] Send the Harvester development environment test report to the agency point of contact.
 - [ ] Confirm with the agency point of contact whether the request will follow Path A or Path B.
 
-# Path A: Add a New DCAT-US 3 Harvest Source While Temporarily Maintaining the Existing Source
+## Path A: Add a New DCAT-US 3 Harvest Source While Temporarily Maintaining the Existing Source
 
 - [ ] Set up a new, additional harvest source record so the agency has an additional DCAT-US 3 harvest source.
 - [ ] Turn on harvesting for the new harvest source.
