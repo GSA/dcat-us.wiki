@@ -611,3 +611,20 @@ Before tagging a release, the Data.gov team and DCAT Interagency Maintenance Tea
 - [ ] Agency outreach message is drafted.
 - [ ] Grace period language is included, if applicable.
 - [ ] Deprecation notice language is included, if applicable.
+
+# Release Notes Checklist
+- [ ] Release version
+- [ ] Release date
+- [ ] Summary of changes
+- [ ] Schema changes
+- [ ] Documentation changes
+- [ ] Bug fixes
+- [ ] Enhancements
+- [ ] Clarifications
+- [ ] Breaking changes, if applicable
+- [ ] Deprecation notices, if applicable
+- [ ] Grace period information
+- [ ] Migration guidance, if applicable
+- [ ] Link to changelog
+- [ ] Link to updated documentation
+- [ ] Contact information for questions
