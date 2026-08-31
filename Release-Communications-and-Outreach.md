@@ -610,7 +610,7 @@ Thank you to agencies that reviewed DCAT-US v3.0 release [Version Number] and pa
 
 Common questions and follow-up items are being tracked and may be added to the DCAT-US technical implementation FAQs:
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 If your agency identifies a possible issue or requested change to the DCAT-US metadata standard, please submit a GitHub issue:
 
@@ -704,7 +704,7 @@ Primary reference for agencies implementing the DCAT-US 3 metadata standard.
 
 ### DCAT-US 3 Technical Implementation FAQs
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 Frequently asked questions related to technical implementation of the DCAT-US 3 metadata standard are posted here as they are developed.
 

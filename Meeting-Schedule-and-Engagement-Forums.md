@@ -266,7 +266,7 @@ Reference for understanding how DCAT-US 3 metadata elements relate to M-25-05-re
 
 ## DCAT-US 3 Technical Implementation FAQs
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 Frequently asked questions related to technical implementation of the DCAT-US 3 metadata standard will be posted here as they are developed.
 

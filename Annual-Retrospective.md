@@ -581,7 +581,7 @@ Primary reference for agencies implementing the DCAT-US 3 metadata standard.
 
 ### DCAT-US 3 Technical Implementation FAQs
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 Frequently asked questions related to technical implementation of the DCAT-US 3 metadata standard are posted here as they are developed.
 

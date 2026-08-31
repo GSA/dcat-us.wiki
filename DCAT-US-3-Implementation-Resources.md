@@ -13,7 +13,7 @@ Agencies should review these resources before submitting harvest source change r
 | DCAT-US 3 Updates | https://resources.data.gov/resources/dcat-us-3-updates/ | Meeting schedule updates and related DCAT-US 3 engagement information |
 | DCAT-US 3 Implementation Guide | https://resources.data.gov/resources/dcat-us-3-implementation/ | Primary implementation reference for DCAT-US 3 |
 | DCAT-US 3 to M-25-05 Crosswalk | https://resources.data.gov/resources/dcat-us-3-crosswalk/ | Crosswalk between DCAT-US 3 metadata elements and M-25-05-related considerations |
-| DCAT-US 3 Technical Implementation FAQs | https://github.com/GSA/dcat-us/wiki | FAQs and technical implementation guidance as developed |
+| DCAT-US 3 Technical Implementation FAQs | https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ | FAQs and technical implementation guidance as developed |
 | DCAT-US GitHub Issues | https://github.com/GSA/dcat-us/issues | Requests or discussions about changes to the DCAT-US metadata standard itself |
 | Current Harvest Sources | https://harvest.data.gov | View current agency harvest sources |
 | Harvest Source Validation Tool | https://harvest.data.gov/validate/ | Validate whether a proposed or updated harvest source is expected to pass validation |
@@ -91,7 +91,7 @@ Agencies should use the crosswalk alongside the **DCAT-US 3 Implementation Guide
 ## DCAT-US 3 Technical Implementation FAQs
 
 **Resource:**  
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 Frequently asked questions related to the technical implementation of the **DCAT-US 3 metadata standard** are being posted to the DCAT-US GitHub wiki as they are developed.
 
@@ -253,7 +253,7 @@ Agencies preparing for DCAT-US 3 implementation should generally begin with the 
    https://resources.data.gov/resources/dcat-us-3-crosswalk/
 
 3. **Check the DCAT-US 3 Technical Implementation FAQs**  
-   https://github.com/GSA/dcat-us/wiki
+   https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 4. **Determine whether Inventory.data.gov access is needed**  
    https://touchpoints.app.cloud.gov/touchpoints/9145dd7e

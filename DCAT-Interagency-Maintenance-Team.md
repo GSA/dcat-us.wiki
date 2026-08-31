@@ -73,7 +73,7 @@ Issues are triaged on a rolling basis. The Data.gov team applies a classificatio
   https://resources.data.gov/resources/dcat-us-3-implementation/
 
 - **DCAT-US 3 Technical Implementation FAQs:**  
-  https://github.com/GSA/dcat-us/wiki
+  https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 - **DCAT-US 3 Updates:**  
   https://resources.data.gov/resources/dcat-us-3-updates/

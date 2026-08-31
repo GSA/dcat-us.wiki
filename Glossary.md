@@ -427,7 +427,7 @@ Frequently asked questions related to technical implementation of the DCAT-US 3 
 
 FAQ page:
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 ---
 

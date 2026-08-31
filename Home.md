@@ -26,7 +26,7 @@ Agencies have several resources available to support DCAT-US 3 implementation:
   https://resources.data.gov/resources/dcat-us-3-crosswalk/
 
 - **DCAT-US 3 Technical Implementation FAQs:**  
-  https://github.com/GSA/dcat-us/wiki
+  https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 - **Inventory.data.gov Access Request Form:**  
   https://touchpoints.app.cloud.gov/touchpoints/9145dd7e

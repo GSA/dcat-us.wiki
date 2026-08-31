@@ -774,7 +774,7 @@ https://resources.data.gov/resources/dcat-us-3-implementation/
 
 ### DCAT-US 3 Technical Implementation FAQs
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 ---
 

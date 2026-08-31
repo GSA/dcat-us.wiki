@@ -12,7 +12,7 @@ Agencies should use this workflow to support DCAT-US 3 implementation, reduce va
 |---|---|---|
 | 1 | Review DCAT-US 3 implementation resources | [DCAT-US 3 Implementation Guide](https://resources.data.gov/resources/dcat-us-3-implementation/) |
 | 2 | Review the DCAT-US 3 to M-25-05 Crosswalk, if applicable | [DCAT-US 3 to M-25-05 Crosswalk](https://resources.data.gov/resources/dcat-us-3-crosswalk/) |
-| 3 | Check technical implementation FAQs | [DCAT-US GitHub Wiki](https://github.com/GSA/dcat-us/wiki) |
+| 3 | Check technical implementation FAQs | [DCAT-US GitHub Wiki](https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ) |
 | 4 | Determine whether Inventory.data.gov access is needed | [Inventory.data.gov Access Request Form](https://touchpoints.app.cloud.gov/touchpoints/9145dd7e) |
 | 5 | Create or update the DCAT-US 3 compliant file | Agency-selected metadata process or Inventory.data.gov |
 | 6 | Review current harvest sources | [harvest.data.gov](https://harvest.data.gov) |
@@ -71,7 +71,7 @@ Agencies should use the crosswalk alongside the DCAT-US 3 Implementation Guide.
 ## Step 3: Check Technical Implementation FAQs
 
 **Resource:**  
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 Frequently asked questions related to technical implementation of the DCAT-US 3 metadata standard are being posted to the DCAT-US GitHub wiki as they are developed.
 
@@ -381,7 +381,7 @@ Reference for understanding how DCAT-US 3 metadata elements relate to M-25-05-re
 
 ### DCAT-US 3 Technical Implementation FAQs
 
-https://github.com/GSA/dcat-us/wiki
+https://github.com/GSA/dcat-us/wiki/DCAT-US-3-Technical-Implementation-FAQ
 
 Frequently asked questions related to technical implementation of the DCAT-US 3 metadata standard are posted here as they are developed.
 
