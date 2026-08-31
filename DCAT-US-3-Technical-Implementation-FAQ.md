@@ -1,5 +1,3 @@
-this page is draft and should be filled in soon
-
 # DCAT-US 3.0
 
 ## Is the DCAT-US 3.0 harvester stable enough to test against, or should we wait for production?
